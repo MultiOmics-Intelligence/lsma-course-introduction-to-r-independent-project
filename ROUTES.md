@@ -41,15 +41,15 @@ GSE52778), licence LGPL. You installed it in Module 4, lesson 1:
 
 1. Explore the data again (Module 4, lesson 1): library sizes, a variance-stabilised PCA coloured by
    treatment and shaped by donor. Which separates the samples more, donor or treatment?
-2. Fit two models (Module 4, lesson 2): the unpaired `~ dex` and the paired `~ cell + dex`. Compare
+2. Fit two models (Module 4, lesson 4): the unpaired `~ dex` and the paired `~ cell + dex`. Compare
    the number of genes with padj < 0.05, and plot one model's log2 fold changes against the other's.
-3. Vary the cut-offs (Module 2, lesson 5, and Module 4, lesson 3): padj < 0.05 and < 0.01, with and
+3. Vary the cut-offs (Module 2, lesson 7, and Module 4, lesson 5): padj < 0.05 and < 0.01, with and
    without a |log2 fold change| > 1 threshold. How many genes stay on the list every time?
-4. Compare unshrunk and apeglm-shrunk fold changes (Module 4, lesson 2) for low-count and
+4. Compare unshrunk and apeglm-shrunk fold changes (Module 4, lesson 4) for low-count and
    high-count genes. Which genes move most, and why?
 5. Check biology you can trust: well-known glucocorticoid response genes such as FKBP5, TSC22D3,
    PER1 and DUSP1 should rise. Plot their normalised counts per donor with `plotCounts()`
-   (Module 4, lesson 3).
+   (Module 4, lesson 5).
 
 **What to deliver:** at least three figures, for example the PCA, the model-against-model fold
 change scatter and a volcano plot of your final choice with a few genes labelled; a results table
@@ -91,24 +91,24 @@ Install them with `BiocManager::install("pasilla")` (and likewise `fission` or `
 
 - *pasilla:* which genes change when pasilla is knocked down, and does the library type
   (single-end or paired-end) need to be in the design? (`~ type + condition`, as the paired design
-  in Module 4, lesson 2.)
+  in Module 4, lesson 4.)
 - *fission:* do wild-type and mutant yeast respond differently to stress at one chosen time point?
   Keep to a two-group or two-factor comparison you can explain; full time-course models go beyond
   this course.
 - *macrophage:* which genes respond to interferon gamma, with donor in the design? Start from the
   gene-level counts described in the package vignette.
 - *NHANES:* is blood pressure associated with physical activity, and does the association hold
-  after adjusting for age and BMI? (Module 2, lessons 2 to 4.)
+  after adjusting for age and BMI? (Module 2, lessons 2, 4 and 5.)
 - *palmerpenguins:* do bill dimensions separate the three species, and what happens to the
-  bill length–depth relation when you ignore species? (Module 2, lesson 4, and Module 3.)
+  bill length–depth relation when you ignore species? (Module 2, lesson 5, and Module 3.)
 
 **What to deliver:** at least three figures that answer your question honestly, the tables behind
 them in `results/`, and a report that states the effect sizes with their uncertainty, not only
 p-values.
 
-**Methods to reuse:** cleaning and reshaping (Module 1, lesson 4); describing data and choosing a
-test (Module 2, lessons 1 to 3); regression with covariates (Module 2, lesson 4); multiple testing
-whenever you test many things (Module 2, lesson 5); choosing the chart, showing distributions and
+**Methods to reuse:** cleaning and reshaping (Module 1, lesson 5); describing data and choosing a
+test (Module 2, lessons 1, 2 and 4); regression with covariates (Module 2, lesson 5); multiple testing
+whenever you test many things (Module 2, lesson 7); choosing the chart, showing distributions and
 uncertainty, colour and axes (Module 3, lessons 1 to 5); for RNA-seq, the whole of Module 4.
 
 **Pitfalls:**
@@ -135,7 +135,7 @@ Bring a question from your work, your studies or your curiosity, and find public
 to answer it. Good sources of public data include GEO (<https://www.ncbi.nlm.nih.gov/geo/>), the
 Bioconductor experiment data packages, the UK Data Service open data, the Office for National
 Statistics and data published with papers under an open licence. You may also simulate data, as in
-Module 2, lesson 5: if you do, keep the simulation script in `scripts/` and say clearly in the
+Module 2, lesson 7: if you do, keep the simulation script in `scripts/` and say clearly in the
 report that the data are synthetic.
 
 **What to deliver:** the same as the other routes. Your plan should explain why the data can answer

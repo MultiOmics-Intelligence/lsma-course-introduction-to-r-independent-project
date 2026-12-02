@@ -23,7 +23,7 @@ heading, in your own words; the grey notes (comments) are hints and can stay or 
 ## Methods
 
 <!-- The steps you will take, and the lessons you will reopen for each one
-     (for example: DESeq2 with design ~ cell + dex, Module 4, lesson 2). -->
+     (for example: DESeq2 with design ~ cell + dex, Module 4, lesson 4). -->
 
 ## Expected figures
 

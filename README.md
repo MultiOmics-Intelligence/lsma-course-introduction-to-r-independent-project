@@ -75,7 +75,7 @@ so you can see later how your plan changed. That record is part of honest work.
 Get your data and record it in `data/README.md`. Small files (a few MB) can go in `data/`. Larger
 files should be fetched by a script: write `scripts/01_data.R` so it downloads the data into
 `data/downloaded/`, which is never committed. Files over 50 MB must not be committed at all. Treat
-`data/` as read-only, as in Module 2, lesson 6.
+`data/` as read-only, as in Module 2, lesson 8.
 
 ### 3. Analysis
 
@@ -85,7 +85,7 @@ Write tables to `results/` and figures to `figures/` from the scripts, never by 
 
 ### 4. Report
 
-Write `report.md` under the headings already there. If you prefer Quarto (Module 2, lesson 6),
+Write `report.md` under the headings already there. If you prefer Quarto (Module 2, lesson 8),
 write `report.qmd` instead and render it to Markdown with `quarto render report.qmd --to gfm`, so
 that `report.md` exists for the check. Refer to each figure by its path, for example
 `![Volcano plot](figures/volcano.png)`.
